@@ -9,7 +9,10 @@ import pandas as pd
 
 #locate and load the trained pipeline
 
-model = joblib.load("./models/titanic_pipeline.pkl")
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR / "models" / "titanic_pipeline.pkl"
+
+model = joblib.load(MODEL_PATH)
 
 app = FastAPI(
       title="Titanic Survival Prediction API",
