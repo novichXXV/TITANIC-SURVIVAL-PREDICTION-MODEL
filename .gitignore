@@ -1,0 +1,11 @@
+ven/
+venv/
+**/ven/
+**/venv/
+.env
+**/.env
+__pycache__/
+**/__pycache__/
+*.pyc
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
